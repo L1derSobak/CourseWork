@@ -22,6 +22,5 @@ namespace CourseWork.Users
 			Password = password;
 			LangTokens = langTokens;
 		}
-
 	}
 }

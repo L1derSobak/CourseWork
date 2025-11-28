@@ -210,7 +210,7 @@
 			Font = new Font("Verdana", 12F, FontStyle.Regular, GraphicsUnit.Point, 204);
 			Margin = new Padding(4);
 			Name = "Register";
-			Text = "Register";
+			Text = "Регистрация";
 			FormClosed += Register_FormClosed;
 			Load += Register_Load;
 			MainMenu.ResumeLayout(false);

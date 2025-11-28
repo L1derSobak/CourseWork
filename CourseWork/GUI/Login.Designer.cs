@@ -218,7 +218,7 @@
 			ClientSize = new Size(800, 450);
 			Controls.Add(Main_Menu);
 			Name = "Login";
-			Text = "Form1";
+			Text = "Вход в систему";
 			FormClosed += Login_FormClosed;
 			Main_Menu.ResumeLayout(false);
 			Main_Menu.PerformLayout();

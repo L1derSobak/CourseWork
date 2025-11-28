@@ -1,4 +1,5 @@
 using CourseWork.Core;
+using CourseWork.GUI;
 using CourseWork.Users;
 
 namespace CourseWork
@@ -32,7 +33,11 @@ namespace CourseWork
 					MessageBox.Show("Вы неверно ввели логин или пароль.", "Неверные данные", MessageBoxButtons.OK);
 					return;
 				}
-				MessageBox.Show("Вы успешно вошли в систему!", "С вовзращением, " + usr.Username, MessageBoxButtons.OK);
+				Program.SetUser(usr);
+				MainMenu mm = new MainMenu();
+				this.Hide();
+				mm.Show();
+				//MessageBox.Show("Вы успешно вошли в систему!", "С вовзращением, " + usr.Username, MessageBoxButtons.OK);
 			}
 		}
 
@@ -46,8 +51,11 @@ namespace CourseWork
 
 		private void Login_FormClosed(object sender, FormClosedEventArgs e)
 		{
-			Application.Exit();
-			//FormHandler.GetInstance().ClosingAll(Helpers.Structures.CallForm.Login);
+			//Как можно и правильно:
+			//Application.Exit();
+
+			//Как я:
+			FormHandler.GetInstance().ClosingAll(Helpers.Structures.CallForm.Login);
 		}
 	}
 }
